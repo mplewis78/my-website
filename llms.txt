@@ -3,7 +3,7 @@
 > Mike Lewis coaches and advises startup founders and CEOs ("I help great founders become great CEOs").
 > He is a General Partner at Enjoy The Work, a five-partner firm that has coached and advised 200+ companies since 2015.
 > Before that he co-founded Qloud (20M monthly users; acquired by BuzzMedia, 2008), co-founded Kapost ($12M ARR;
-> acquired by Upland Software), was Head of Product at Airbnb from 2015 to 2019 (first product hire for Airbnb for Work, later led product for Airbnb Lux),
+> acquired by Upland Software), was a Product Lead at Airbnb from 2015 to 2019 (first product hire for Airbnb for Work, later led product for Airbnb Lux),
 > and was co-founder and CEO of Onward (acquired by Royal Ambulance, 2021). He lives in Mill Valley, California
 > (Marin County, north of San Francisco) and works with founders worldwide.
 
